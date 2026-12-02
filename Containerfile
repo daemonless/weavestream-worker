@@ -77,9 +77,11 @@ LABEL org.opencontainers.image.title="Weavestream Worker" \
       io.daemonless.upstream-jq="${UPSTREAM_JQ}" \
       io.daemonless.packages="${PACKAGES}"
 
-RUN pkg update && pkg install -y ${PACKAGES} && \
+RUN pkg-slim enable && \
+    pkg update && \
+    pkg install -y ${PACKAGES} && \
     pkg clean -ay && \
-    rm -rf /var/cache/pkg/* /var/db/pkg/repos/* && \
+    rm -rf /var/cache/pkg/* /var/db/pkg/repos/* /var/db/pkg/repo-*.sqlite && \
     cp /usr/local/libexec/prisma-engines/libquery_engine.so /usr/local/libexec/prisma-engines/libquery_engine.node
 
 ENV NODE_ENV=production \
