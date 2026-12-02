@@ -17,10 +17,7 @@ Background queue worker and scheduled task runner for Weavestream, an open-sourc
 | **Source** | [https://github.com/Weavestream/Weavestream](https://github.com/Weavestream/Weavestream) |
 | **Website** | [https://weavestream.io](https://weavestream.io) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `latest` | **FreeBSD Port**. Built from latest FreeBSD packages. | Most users — recommended. |
+This image is part of the [Weavestream Stack](https://daemonless.io/images/weavestream).
 
 ## Parameters
 
@@ -52,7 +49,10 @@ Background queue worker and scheduled task runner for Weavestream, an open-sourc
 | `/var/lib/weavestream/files` | Uploaded attachments and documents (shared with API) |
 | `/var/lib/weavestream/backup` | Backup storage directory (worker writes scheduled database exports) |
 
-This image is part of the [Weavestream Stack](https://daemonless.io/images/weavestream).
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `latest` | **FreeBSD Port**. Built from latest FreeBSD packages. | Most users — recommended. |
 
 **Architectures:** amd64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
