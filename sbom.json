@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-02T18:32:10Z",
+  "generated": "2026-12-06T22:09:57Z",
   "image": "weavestream-worker",
   "tags": {
     "latest": {
-      "app_version": "1.15.0",
+      "app_version": "1.16.0",
       "arch": "amd64",
-      "generated": "2026-12-02T18:30:53Z",
+      "generated": "2026-12-06T22:08:52Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -70,7 +70,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -189,7 +189,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -210,7 +210,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -331,7 +331,7 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
@@ -440,7 +440,7 @@
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
@@ -4244,7 +4244,7 @@
           {
             "name": "dompurify",
             "purl": "",
-            "version": "3.4.17"
+            "version": "3.5.1"
           },
           {
             "name": "dotenv",
@@ -4839,7 +4839,7 @@
           {
             "name": "handlebars",
             "purl": "",
-            "version": "4.7.9"
+            "version": "4.7.10"
           },
           {
             "name": "happy-dom",
@@ -6537,7 +6537,7 @@
             "version": "6.19.0"
           },
           {
-            "name": "prisma-client-2edcffc2ed318438fafebbf2388d183458ea09a2d1a91c885205691a58de0975",
+            "name": "prisma-client-d64a3d1ef24a666ccf0c593bed4620aac4eb80f1449b47075c305ef7582791e9",
             "purl": "",
             "version": "6.19.0"
           },
