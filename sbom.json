@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-06T22:09:57Z",
+  "generated": "2026-12-13T23:28:23Z",
   "image": "weavestream-worker",
   "tags": {
     "latest": {
-      "app_version": "1.16.0",
+      "app_version": "1.16.1",
       "arch": "amd64",
-      "generated": "2026-12-06T22:08:52Z",
+      "generated": "2026-12-13T23:27:35Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -266,7 +266,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -4534,7 +4534,7 @@
           {
             "name": "exsolve",
             "purl": "",
-            "version": "1.2.0"
+            "version": "1.3.1"
           },
           {
             "name": "extend",
