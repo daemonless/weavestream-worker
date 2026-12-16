@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-13T23:28:23Z",
+  "generated": "2026-12-16T11:14:23Z",
   "image": "weavestream-worker",
   "tags": {
     "latest": {
-      "app_version": "1.16.1",
+      "app_version": "1.17.0",
       "arch": "amd64",
-      "generated": "2026-12-13T23:27:35Z",
+      "generated": "2026-12-16T11:13:11Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -280,7 +280,7 @@
               "MIT"
             ],
             "name": "curl",
-            "version": "8.23.0_1"
+            "version": "8.24.0"
           },
           {
             "licenses": [
@@ -433,7 +433,7 @@
               "MIT"
             ],
             "name": "node24",
-            "version": "24.22.3"
+            "version": "24.24.0"
           },
           {
             "licenses": [
@@ -1554,7 +1554,7 @@
           {
             "name": "@ioredis/commands",
             "purl": "",
-            "version": "1.10.0"
+            "version": "2.4.0"
           },
           {
             "name": "@isaacs/cliui",
@@ -1809,7 +1809,7 @@
           {
             "name": "@modelcontextprotocol/sdk",
             "purl": "",
-            "version": "1.32.1"
+            "version": "1.32.2"
           },
           {
             "name": "@my-scope/package-a",
@@ -1829,17 +1829,17 @@
           {
             "name": "@nestjs/common",
             "purl": "",
-            "version": "11.2.8"
+            "version": "11.2.12"
           },
           {
             "name": "@nestjs/core",
             "purl": "",
-            "version": "11.2.8"
+            "version": "11.2.12"
           },
           {
             "name": "@nestjs/platform-express",
             "purl": "",
-            "version": "11.2.8"
+            "version": "11.2.12"
           },
           {
             "name": "@nestjs/schematics",
@@ -1849,12 +1849,12 @@
           {
             "name": "@nestjs/testing",
             "purl": "",
-            "version": "11.2.8"
+            "version": "11.2.12"
           },
           {
             "name": "@nestjs/throttler",
             "purl": "",
-            "version": "6.7.1"
+            "version": "6.8.0"
           },
           {
             "name": "@next/env",
@@ -1899,27 +1899,32 @@
           {
             "name": "@otplib/core",
             "purl": "",
-            "version": "12.0.1"
+            "version": "13.6.0"
           },
           {
-            "name": "@otplib/plugin-crypto",
+            "name": "@otplib/hotp",
             "purl": "",
-            "version": "12.0.1"
+            "version": "13.6.0"
           },
           {
-            "name": "@otplib/plugin-thirty-two",
+            "name": "@otplib/plugin-base32-scure",
             "purl": "",
-            "version": "12.0.1"
+            "version": "13.6.0"
           },
           {
-            "name": "@otplib/preset-default",
+            "name": "@otplib/plugin-crypto-noble",
             "purl": "",
-            "version": "12.0.1"
+            "version": "13.6.0"
           },
           {
-            "name": "@otplib/preset-v11",
+            "name": "@otplib/totp",
             "purl": "",
-            "version": "12.0.1"
+            "version": "13.6.0"
+          },
+          {
+            "name": "@otplib/uri",
+            "purl": "",
+            "version": "13.6.0"
           },
           {
             "name": "@oxc-parser/binding-freebsd-x64",
@@ -2142,6 +2147,11 @@
             "version": "1.1.0"
           },
           {
+            "name": "@scure/base",
+            "purl": "",
+            "version": "2.5.1"
+          },
+          {
             "name": "@sinclair/typebox",
             "purl": "",
             "version": "0.34.52"
@@ -2169,7 +2179,7 @@
           {
             "name": "@tanstack/history",
             "purl": "",
-            "version": "1.162.4"
+            "version": "1.162.5"
           },
           {
             "name": "@tanstack/query-core",
@@ -2184,7 +2194,7 @@
           {
             "name": "@tanstack/react-router",
             "purl": "",
-            "version": "1.170.41"
+            "version": "1.171.0"
           },
           {
             "name": "@tanstack/react-store",
@@ -2194,7 +2204,7 @@
           {
             "name": "@tanstack/router-core",
             "purl": "",
-            "version": "1.171.34"
+            "version": "1.172.0"
           },
           {
             "name": "@tanstack/store",
@@ -2219,197 +2229,197 @@
           {
             "name": "@tiptap/core",
             "purl": "",
-            "version": "3.31.4"
+            "version": "3.35.2"
           },
           {
             "name": "@tiptap/extension-blockquote",
             "purl": "",
-            "version": "3.31.4"
+            "version": "3.35.2"
           },
           {
             "name": "@tiptap/extension-bold",
             "purl": "",
-            "version": "3.31.4"
+            "version": "3.35.2"
           },
           {
             "name": "@tiptap/extension-bubble-menu",
             "purl": "",
-            "version": "3.31.4"
+            "version": "3.35.2"
           },
           {
             "name": "@tiptap/extension-bullet-list",
             "purl": "",
-            "version": "3.31.4"
+            "version": "3.35.2"
           },
           {
             "name": "@tiptap/extension-code",
             "purl": "",
-            "version": "3.31.4"
+            "version": "3.35.2"
           },
           {
             "name": "@tiptap/extension-code-block",
             "purl": "",
-            "version": "3.31.4"
+            "version": "3.35.2"
           },
           {
             "name": "@tiptap/extension-document",
             "purl": "",
-            "version": "3.31.4"
+            "version": "3.35.2"
           },
           {
             "name": "@tiptap/extension-dropcursor",
             "purl": "",
-            "version": "3.31.4"
+            "version": "3.35.2"
           },
           {
             "name": "@tiptap/extension-floating-menu",
             "purl": "",
-            "version": "3.31.4"
+            "version": "3.35.2"
           },
           {
             "name": "@tiptap/extension-gapcursor",
             "purl": "",
-            "version": "3.31.4"
+            "version": "3.35.2"
           },
           {
             "name": "@tiptap/extension-hard-break",
             "purl": "",
-            "version": "3.31.4"
+            "version": "3.35.2"
           },
           {
             "name": "@tiptap/extension-heading",
             "purl": "",
-            "version": "3.31.4"
+            "version": "3.35.2"
           },
           {
             "name": "@tiptap/extension-horizontal-rule",
             "purl": "",
-            "version": "3.31.4"
+            "version": "3.35.2"
           },
           {
             "name": "@tiptap/extension-image",
             "purl": "",
-            "version": "3.31.4"
+            "version": "3.35.2"
           },
           {
             "name": "@tiptap/extension-italic",
             "purl": "",
-            "version": "3.31.4"
+            "version": "3.35.2"
           },
           {
             "name": "@tiptap/extension-link",
             "purl": "",
-            "version": "3.31.4"
+            "version": "3.35.2"
           },
           {
             "name": "@tiptap/extension-list",
             "purl": "",
-            "version": "3.31.4"
+            "version": "3.35.2"
           },
           {
             "name": "@tiptap/extension-list-item",
             "purl": "",
-            "version": "3.31.4"
+            "version": "3.35.2"
           },
           {
             "name": "@tiptap/extension-list-keymap",
             "purl": "",
-            "version": "3.31.4"
+            "version": "3.35.2"
           },
           {
             "name": "@tiptap/extension-mention",
             "purl": "",
-            "version": "3.31.4"
+            "version": "3.35.2"
           },
           {
             "name": "@tiptap/extension-ordered-list",
             "purl": "",
-            "version": "3.31.4"
+            "version": "3.35.2"
           },
           {
             "name": "@tiptap/extension-paragraph",
             "purl": "",
-            "version": "3.31.4"
+            "version": "3.35.2"
           },
           {
             "name": "@tiptap/extension-placeholder",
             "purl": "",
-            "version": "3.31.4"
+            "version": "3.35.2"
           },
           {
             "name": "@tiptap/extension-strike",
             "purl": "",
-            "version": "3.31.4"
+            "version": "3.35.2"
           },
           {
             "name": "@tiptap/extension-table",
             "purl": "",
-            "version": "3.31.4"
+            "version": "3.35.2"
           },
           {
             "name": "@tiptap/extension-table-cell",
             "purl": "",
-            "version": "3.31.4"
+            "version": "3.35.2"
           },
           {
             "name": "@tiptap/extension-table-header",
             "purl": "",
-            "version": "3.31.4"
+            "version": "3.35.2"
           },
           {
             "name": "@tiptap/extension-table-row",
             "purl": "",
-            "version": "3.31.4"
+            "version": "3.35.2"
           },
           {
             "name": "@tiptap/extension-task-item",
             "purl": "",
-            "version": "3.31.4"
+            "version": "3.35.2"
           },
           {
             "name": "@tiptap/extension-task-list",
             "purl": "",
-            "version": "3.31.4"
+            "version": "3.35.2"
           },
           {
             "name": "@tiptap/extension-text",
             "purl": "",
-            "version": "3.31.4"
+            "version": "3.35.2"
           },
           {
             "name": "@tiptap/extension-underline",
             "purl": "",
-            "version": "3.31.4"
+            "version": "3.35.2"
           },
           {
             "name": "@tiptap/extensions",
             "purl": "",
-            "version": "3.31.4"
+            "version": "3.35.2"
           },
           {
             "name": "@tiptap/html",
             "purl": "",
-            "version": "3.31.4"
+            "version": "3.35.2"
           },
           {
             "name": "@tiptap/pm",
             "purl": "",
-            "version": "3.31.4"
+            "version": "3.35.2"
           },
           {
             "name": "@tiptap/react",
             "purl": "",
-            "version": "3.31.4"
+            "version": "3.35.2"
           },
           {
             "name": "@tiptap/starter-kit",
             "purl": "",
-            "version": "3.31.4"
+            "version": "3.35.2"
           },
           {
             "name": "@tiptap/suggestion",
             "purl": "",
-            "version": "3.31.4"
+            "version": "3.35.2"
           },
           {
             "name": "@tokenizer/inflate",
@@ -2789,7 +2799,7 @@
           {
             "name": "@types/node",
             "purl": "",
-            "version": "24.12.2"
+            "version": "24.19.5"
           },
           {
             "name": "@types/nodemailer",
@@ -3474,7 +3484,7 @@
           {
             "name": "bullmq",
             "purl": "",
-            "version": "5.81.5"
+            "version": "6.7.14"
           },
           {
             "name": "busboy",
@@ -3635,11 +3645,6 @@
             "name": "clone",
             "purl": "",
             "version": "1.0.4"
-          },
-          {
-            "name": "cluster-key-slot",
-            "purl": "",
-            "version": "1.1.1"
           },
           {
             "name": "cmdk",
@@ -3814,7 +3819,7 @@
           {
             "name": "cron-parser",
             "purl": "",
-            "version": "4.9.0"
+            "version": "5.10.7"
           },
           {
             "name": "cross-env",
@@ -5024,7 +5029,7 @@
           {
             "name": "ioredis",
             "purl": "",
-            "version": "5.11.1"
+            "version": "6.2.0"
           },
           {
             "name": "ip-address",
@@ -6034,12 +6039,12 @@
           {
             "name": "msgpackr",
             "purl": "",
-            "version": "2.0.5"
+            "version": "2.1.4"
           },
           {
             "name": "msgpackr-extract",
             "purl": "",
-            "version": "3.0.4"
+            "version": "3.0.7"
           },
           {
             "name": "multer",
@@ -6264,7 +6269,7 @@
           {
             "name": "otplib",
             "purl": "",
-            "version": "12.0.1"
+            "version": "13.6.0"
           },
           {
             "name": "own-keys",
@@ -6519,7 +6524,7 @@
           {
             "name": "prettier",
             "purl": "",
-            "version": "3.9.9"
+            "version": "3.10.3"
           },
           {
             "name": "pretty-bytes",
@@ -6564,17 +6569,17 @@
           {
             "name": "prosemirror-changeset",
             "purl": "",
-            "version": "2.4.1"
+            "version": "2.4.7"
           },
           {
             "name": "prosemirror-commands",
             "purl": "",
-            "version": "1.7.1"
+            "version": "1.7.2"
           },
           {
             "name": "prosemirror-dropcursor",
             "purl": "",
-            "version": "1.8.2"
+            "version": "1.8.4"
           },
           {
             "name": "prosemirror-gapcursor",
@@ -6584,7 +6589,7 @@
           {
             "name": "prosemirror-history",
             "purl": "",
-            "version": "1.5.0"
+            "version": "1.5.3"
           },
           {
             "name": "prosemirror-inputrules",
@@ -6755,11 +6760,6 @@
             "name": "redis-errors",
             "purl": "",
             "version": "1.2.0"
-          },
-          {
-            "name": "redis-parser",
-            "purl": "",
-            "version": "3.0.0"
           },
           {
             "name": "reflect-metadata",
@@ -7367,11 +7367,6 @@
             "version": "1.6.0"
           },
           {
-            "name": "thirty-two",
-            "purl": "",
-            "version": "1.0.2"
-          },
-          {
             "name": "thread-stream",
             "purl": "",
             "version": "4.2.0"
@@ -7469,7 +7464,7 @@
           {
             "name": "ts-jest",
             "purl": "",
-            "version": "29.4.14"
+            "version": "29.4.15"
           },
           {
             "name": "ts-node",
@@ -7589,7 +7584,7 @@
           {
             "name": "undici-types",
             "purl": "",
-            "version": "7.16.0"
+            "version": "7.24.6"
           },
           {
             "name": "unicode-canonical-property-names-ecmascript",
@@ -8033,12 +8028,12 @@
         "freebsd": 70,
         "go": 0,
         "java": 0,
-        "node": 1502,
+        "node": 1501,
         "php": 0,
         "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 1572
+        "total": 1571
       }
     }
   }
