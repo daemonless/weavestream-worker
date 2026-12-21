@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-21T00:01:01Z",
+  "generated": "2026-12-21T09:30:06Z",
   "image": "weavestream-worker",
   "tags": {
     "latest": {
-      "app_version": "1.18.0",
+      "app_version": "1.19.0",
       "arch": "amd64",
-      "generated": "2026-12-20T23:59:54Z",
+      "generated": "2026-12-21T09:28:59Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -6522,7 +6522,7 @@
             "version": "6.19.0"
           },
           {
-            "name": "prisma-client-d64a3d1ef24a666ccf0c593bed4620aac4eb80f1449b47075c305ef7582791e9",
+            "name": "prisma-client-e72996a2048905ef40d04244cc6290baffacc908366204bcb9092ccc205151bf",
             "purl": "",
             "version": "6.19.0"
           },
