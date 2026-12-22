@@ -54,7 +54,7 @@ This image is part of the [Weavestream Stack](https://daemonless.io/images/weave
 | :--- | :--- | :--- |
 | `latest` | **FreeBSD Port**. Built from latest FreeBSD packages. | Most users — recommended. |
 
-**Architectures:** amd64
+**Architectures:** amd64, aarch64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
 **Base:** FreeBSD 15.1
 

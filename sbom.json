@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-21T09:30:06Z",
+  "generated": "2026-12-22T15:28:15Z",
   "image": "weavestream-worker",
   "tags": {
-    "latest": {
+    "latest-amd64": {
       "app_version": "1.19.0",
       "arch": "amd64",
-      "generated": "2026-12-21T09:28:59Z",
+      "generated": "2026-12-22T15:27:12Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
