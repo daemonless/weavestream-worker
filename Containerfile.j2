@@ -9,6 +9,7 @@ ARG UPSTREAM_JQ=".tag_name"
 ENV PNPM_HOME="/pnpm" \
     PATH="/pnpm:$PATH" \
     COREPACK_ENABLE_DOWNLOAD_PROMPT=0 \
+    NODE_OPTIONS="--max-old-space-size=4096" \
     PRISMA_SCHEMA_ENGINE_BINARY="/usr/local/libexec/prisma-engines/schema-engine" \
     PRISMA_QUERY_ENGINE_LIBRARY="/usr/local/libexec/prisma-engines/libquery_engine.so"
 
