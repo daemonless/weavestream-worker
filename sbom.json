@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-27T14:34:39Z",
+  "generated": "2026-12-27T23:21:30Z",
   "image": "weavestream-worker",
   "tags": {
     "latest-amd64": {
-      "app_version": "1.20.0",
+      "app_version": "1.21.0",
       "arch": "amd64",
-      "generated": "2026-12-27T14:29:22Z",
+      "generated": "2026-12-27T23:20:14Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -447,7 +447,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg-slim",
-            "version": "0.1.4"
+            "version": "0.1.5"
           },
           {
             "licenses": [
